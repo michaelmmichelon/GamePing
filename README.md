@@ -17,7 +17,7 @@
 
 ## O que ele faz
 
-- **Detecta o jogo e o servidor sozinho.** Abra o jogo, entre numa partida e abra o GamePing. Funciona com jogos que usam UDP (CS2, Valorant, Fortnite, Dota 2 e outros). Os demais podem ser escolhidos numa lista.
+- **Detecta o jogo e o servidor sozinho.** Abra o jogo, entre numa partida e abra o GamePing. Funciona com jogos que usam UDP (CS2, Valorant, Fortnite, Dota 2 e outros) e com jogos que usam TCP (MMOs, estratégia, cartas). Se algum não for reconhecido, é só escolher numa lista.
 - **Ping ao vivo por cima do jogo.** Uma janelinha com ping, jitter e perda de pacotes. Dá para ajustar tamanho, transparência e modo mínimo, e mostrar ou esconder com **Ctrl + Shift + P**.
 - **Alertas durante a partida.** Avisa quando há perda de pacotes, pico de ping ou algum programa fazendo download pesado em segundo plano.
 - **Diagnóstico.** Compara o ping até o seu roteador com o ping até o servidor e diz se o problema está no Wi-Fi ou roteador, no provedor ou na distância.
